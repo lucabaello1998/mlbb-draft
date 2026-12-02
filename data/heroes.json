@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-11",
+  "actualizado": "2026-12-02",
   "nota": "Tier list curada a mano: ordena por facilidad para ganar ranked con equipo aleatorio, no por winrate de torneo. Cambia con cada parche. Los counters son contra héroes de esta lista.",
   "heroes": [
     {
@@ -36,14 +36,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "A",
-        "zathong": "A",
-        "esportsnet": "C"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 49.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -97,7 +96,7 @@
       "metaNotas": [
         "Balanced 49.7% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -150,7 +149,7 @@
       "metaNotas": [
         "53.7% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -198,11 +197,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -250,11 +248,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -302,14 +299,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.3% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -363,7 +359,7 @@
         "Balanced 50.5% win rate in ranked",
         "Top 15 in the MLCounters meta ranking (#4)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -417,7 +413,7 @@
       "metaNotas": [
         "54.3% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -465,14 +461,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S",
-        "zathong": "S",
-        "esportsnet": "C"
+        "zathong": "S"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 51.8% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -519,11 +514,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "B",
-        "zathong": "C",
-        "esportsnet": "B"
+        "zathong": "C"
       },
       "tierDisparidad": false,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -571,14 +565,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "B"
+        "zathong": "A"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 49.5% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -626,11 +619,10 @@
       "tierFuentes": {
         "axeetech": "D",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -677,11 +669,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "B",
-        "zathong": "A",
-        "esportsnet": "B"
+        "zathong": "A"
       },
       "tierDisparidad": false,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -731,7 +722,7 @@
         "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -780,11 +771,10 @@
       "tierFuentes": {
         "axeetech": "D",
         "pocketgamer": "C",
-        "zathong": "S+",
-        "esportsnet": "A"
+        "zathong": "S+"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -831,14 +821,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "B",
-        "zathong": "S+",
-        "esportsnet": "A"
+        "zathong": "S+"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "52.7% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -889,7 +878,7 @@
         "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -940,7 +929,7 @@
         "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -988,14 +977,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 50.1% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1043,14 +1031,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "A"
+        "zathong": "B"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 49.0% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1101,7 +1088,7 @@
         "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mixto",
         "alcance": "melee",
@@ -1149,11 +1136,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1201,14 +1187,13 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "A"
+        "zathong": "B"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 49.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1257,14 +1242,13 @@
       "tierFuentes": {
         "axeetech": "S",
         "pocketgamer": "S+",
-        "zathong": "S",
-        "esportsnet": "C"
+        "zathong": "S"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "54.6% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mixto",
         "alcance": null,
@@ -1311,14 +1295,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "B"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "52.4% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -1366,11 +1349,10 @@
       "tierFuentes": {
         "axeetech": "D",
         "pocketgamer": "S",
-        "zathong": "B",
-        "esportsnet": "C"
+        "zathong": "B"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1418,11 +1400,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "C",
-        "esportsnet": "S"
+        "zathong": "C"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1471,14 +1452,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "A",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 49.8% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -1526,14 +1506,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "54.0% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -1580,15 +1559,14 @@
       "tierFuentes": {
         "axeetech": "S",
         "pocketgamer": "C",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "52.8% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#11)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -1629,14 +1607,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "A",
-        "zathong": "C",
-        "esportsnet": "C"
+        "zathong": "C"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.1% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1684,7 +1661,7 @@
       "metaNotas": [
         "Balanced 50.6% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1726,14 +1703,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 50.9% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -1778,7 +1754,7 @@
         "zathong": "B"
       },
       "tierDisparidad": false,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1820,11 +1796,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "B",
-        "zathong": "A",
-        "esportsnet": "C"
+        "zathong": "A"
       },
       "tierDisparidad": false,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1873,7 +1848,7 @@
         "56.6% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#13)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -1921,7 +1896,7 @@
       "metaNotas": [
         "Balanced 49.1% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -1963,14 +1938,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "C",
-        "zathong": "C",
-        "esportsnet": "B"
+        "zathong": "C"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 50.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -2015,7 +1989,7 @@
         "zathong": "B"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -2063,7 +2037,7 @@
       "metaNotas": [
         "Balanced 51.6% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mixto",
         "alcance": "melee",
@@ -2105,14 +2079,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "A"
+        "zathong": "B"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 51.9% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -2154,11 +2127,10 @@
       "tierFuentes": {
         "axeetech": "D",
         "pocketgamer": "C",
-        "zathong": "C",
-        "esportsnet": "A"
+        "zathong": "C"
       },
       "tierDisparidad": false,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -2207,7 +2179,7 @@
         "Balanced 51.9% win rate in ranked",
         "Top 15 in the MLCounters meta ranking (#1)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -2249,14 +2221,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "52.2% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -2298,14 +2269,13 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "B"
+        "zathong": "A"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.0% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -2347,15 +2317,14 @@
       "tierFuentes": {
         "axeetech": "S+",
         "pocketgamer": "D",
-        "zathong": "B",
-        "esportsnet": "B"
+        "zathong": "B"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "53.5% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#12)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -2403,7 +2372,7 @@
       "metaNotas": [
         "Balanced 51.1% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -2445,11 +2414,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "A",
-        "zathong": "S",
-        "esportsnet": "C"
+        "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -2491,14 +2459,13 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "A"
+        "zathong": "B"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.5% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -2546,7 +2513,7 @@
       "metaNotas": [
         "Balanced 51.5% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -2594,7 +2561,7 @@
       "metaNotas": [
         "Balanced 49.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -2636,14 +2603,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "D",
-        "zathong": "S",
-        "esportsnet": "B"
+        "zathong": "S"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 51.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -2685,11 +2651,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "S"
+        "zathong": "B"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -2731,11 +2696,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S",
-        "zathong": "S+",
-        "esportsnet": "B"
+        "zathong": "S+"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -2783,7 +2747,7 @@
       "metaNotas": [
         "52.8% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -2825,11 +2789,10 @@
       "tierFuentes": {
         "axeetech": "D",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -2870,14 +2833,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S",
-        "zathong": "S",
-        "esportsnet": "A"
+        "zathong": "S"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 51.3% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -2919,14 +2881,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S",
-        "zathong": "S",
-        "esportsnet": "C"
+        "zathong": "S"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "52.6% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -2974,7 +2935,7 @@
       "metaNotas": [
         "Balanced 49.9% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3016,11 +2977,10 @@
       "tierFuentes": {
         "axeetech": "D",
         "pocketgamer": "B",
-        "zathong": "C",
-        "esportsnet": "S"
+        "zathong": "C"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -3065,7 +3025,7 @@
         "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -3107,11 +3067,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S",
-        "zathong": "S+",
-        "esportsnet": "S"
+        "zathong": "S+"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3153,11 +3112,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S+",
-        "zathong": "S+",
-        "esportsnet": "B"
+        "zathong": "S+"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3199,15 +3157,14 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "D",
-        "zathong": "D",
-        "esportsnet": "A"
+        "zathong": "D"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 51.1% win rate in ranked",
         "Top 15 in the MLCounters meta ranking (#15)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3249,11 +3206,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "B"
+        "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -3295,14 +3251,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "B",
-        "zathong": "C",
-        "esportsnet": "B"
+        "zathong": "C"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "52.7% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -3347,7 +3302,7 @@
         "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3392,7 +3347,7 @@
         "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -3440,7 +3395,7 @@
       "metaNotas": [
         "Balanced 51.6% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -3482,14 +3437,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S+",
-        "zathong": "S",
-        "esportsnet": "C"
+        "zathong": "S"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 50.0% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -3530,11 +3484,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "B"
+        "zathong": "B"
       },
       "tierDisparidad": false,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -3576,11 +3529,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "C",
-        "zathong": "D",
-        "esportsnet": "S"
+        "zathong": "D"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -3622,14 +3574,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "A",
-        "zathong": "C",
-        "esportsnet": "A"
+        "zathong": "C"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.5% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3670,14 +3621,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "D",
-        "zathong": "D",
-        "esportsnet": "S"
+        "zathong": "D"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 49.1% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -3719,11 +3669,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "S"
+        "zathong": "B"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3765,14 +3714,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "B",
-        "zathong": "C",
-        "esportsnet": "A"
+        "zathong": "C"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 50.4% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3814,11 +3762,10 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "D",
-        "zathong": "S+",
-        "esportsnet": "A"
+        "zathong": "S+"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -3860,14 +3807,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "C",
-        "zathong": "B",
-        "esportsnet": "C"
+        "zathong": "B"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "53.4% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -3909,11 +3855,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -3961,7 +3906,7 @@
       "metaNotas": [
         "Balanced 49.7% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -4003,11 +3948,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "D",
-        "zathong": "D",
-        "esportsnet": "C"
+        "zathong": "D"
       },
       "tierDisparidad": false,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -4056,7 +4000,7 @@
         "61.3% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#3)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -4098,11 +4042,10 @@
       "tierFuentes": {
         "axeetech": "D",
         "pocketgamer": "S+",
-        "zathong": "S",
-        "esportsnet": "A"
+        "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -4146,7 +4089,7 @@
         "pocketgamer": "S+"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mixto",
         "alcance": "ranged",
@@ -4187,14 +4130,13 @@
       "tierFuentes": {
         "axeetech": "S",
         "pocketgamer": "B",
-        "zathong": "C",
-        "esportsnet": "S"
+        "zathong": "C"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "53.7% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -4241,7 +4183,7 @@
       "metaNotas": [
         "Balanced 51.8% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -4283,14 +4225,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "C",
-        "zathong": "C",
-        "esportsnet": "C"
+        "zathong": "C"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 50.3% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -4332,11 +4273,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "C",
-        "zathong": "C",
-        "esportsnet": "C"
+        "zathong": "C"
       },
       "tierDisparidad": false,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -4378,14 +4318,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "A",
-        "zathong": "A",
-        "esportsnet": "C"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 51.0% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -4426,14 +4365,13 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S+",
-        "zathong": "S",
-        "esportsnet": "B"
+        "zathong": "S"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 51.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -4475,14 +4413,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "A",
-        "zathong": "S",
-        "esportsnet": "B"
+        "zathong": "S"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 49.6% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -4530,7 +4467,7 @@
       "metaNotas": [
         "Balanced 49.8% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -4572,14 +4509,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "D",
-        "zathong": "C",
-        "esportsnet": "B"
+        "zathong": "C"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 49.5% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -4621,11 +4557,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "S"
+        "zathong": "B"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -4667,11 +4602,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S+",
-        "zathong": "S",
-        "esportsnet": "S"
+        "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mixto",
         "alcance": "melee",
@@ -4719,7 +4653,7 @@
       "metaNotas": [
         "54.7% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mixto",
         "alcance": "ranged",
@@ -4767,7 +4701,7 @@
       "metaNotas": [
         "54.9% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -4811,7 +4745,7 @@
         "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": null,
@@ -4853,15 +4787,14 @@
       "tierFuentes": {
         "axeetech": "S",
         "pocketgamer": "S+",
-        "zathong": "S+",
-        "esportsnet": "C"
+        "zathong": "S+"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 51.1% win rate in ranked",
         "Top 15 in the MLCounters meta ranking (#14)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -4902,11 +4835,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S",
-        "zathong": "S",
-        "esportsnet": "A"
+        "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": null,
@@ -4953,7 +4885,7 @@
       "metaNotas": [
         "Balanced 51.3% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -4995,15 +4927,14 @@
       "tierFuentes": {
         "axeetech": "S+",
         "pocketgamer": "S",
-        "zathong": "B",
-        "esportsnet": "B"
+        "zathong": "B"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "53.2% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#10)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mixto",
         "alcance": "melee",
@@ -5051,7 +4982,7 @@
       "metaNotas": [
         "Balanced 50.6% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -5093,11 +5024,10 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "B",
-        "zathong": "D",
-        "esportsnet": "A"
+        "zathong": "D"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -5138,11 +5068,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S+",
-        "zathong": "S",
-        "esportsnet": "A"
+        "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -5182,14 +5111,13 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 49.1% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -5236,7 +5164,7 @@
       "metaNotas": [
         "Balanced 50.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -5284,7 +5212,7 @@
       "metaNotas": [
         "Balanced 49.5% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -5325,14 +5253,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S+",
-        "zathong": "C",
-        "esportsnet": "B"
+        "zathong": "C"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.0% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": null,
@@ -5373,14 +5300,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "A",
-        "zathong": "B",
-        "esportsnet": "S"
+        "zathong": "B"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 49.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": null,
@@ -5421,14 +5347,13 @@
       "tierOrigen": "medido (MLBB Hub + MLCounters)",
       "tierFuentes": {
         "axeetech": "B",
-        "pocketgamer": "S+",
-        "esportsnet": "C"
+        "pocketgamer": "S+"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 49.6% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -5470,14 +5395,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "52.4% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -5525,7 +5449,7 @@
       "metaNotas": [
         "Balanced 51.0% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -5567,14 +5491,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S",
-        "zathong": "S",
-        "esportsnet": "C"
+        "zathong": "S"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "52.5% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -5616,14 +5539,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S+",
-        "zathong": "S+",
-        "esportsnet": "A"
+        "zathong": "S+"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.4% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -5665,11 +5587,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "A",
-        "zathong": "A",
-        "esportsnet": "B"
+        "zathong": "A"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -5716,7 +5637,7 @@
       "metaNotas": [
         "Balanced 50.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -5765,7 +5686,7 @@
         "53.7% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#9)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -5806,11 +5727,10 @@
       "tierFuentes": {
         "axeetech": "C",
         "pocketgamer": "S+",
-        "zathong": "S",
-        "esportsnet": "A"
+        "zathong": "S"
       },
       "tierDisparidad": true,
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": null,
@@ -5858,7 +5778,7 @@
       "metaNotas": [
         "Balanced 49.6% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -5899,14 +5819,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "52.2% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mixto",
         "alcance": null,
@@ -5948,14 +5867,13 @@
       "tierFuentes": {
         "axeetech": "S",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "54.1% win rate in ranked (MLBB Hub, patch 2.2.16a)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "ranged",
@@ -5997,14 +5915,13 @@
       "tierFuentes": {
         "axeetech": "A",
         "pocketgamer": "S+",
-        "zathong": "A",
-        "esportsnet": "S"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "Balanced 51.3% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -6046,15 +5963,14 @@
       "tierFuentes": {
         "axeetech": "S+",
         "pocketgamer": "S",
-        "zathong": "A",
-        "esportsnet": "A"
+        "zathong": "A"
       },
       "tierDisparidad": false,
       "metaNotas": [
         "54.5% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#6)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -6075,14 +5991,19 @@
       "nombre": "Hirara",
       "rol": "Assassin",
       "carril": "Jungla",
-      "dificultad": 2,
+      "dificultad": 3,
       "tier": "A",
       "curado": false,
-      "tags": [],
+      "tags": [
+        "físico",
+        "melee",
+        "persecución",
+        "rematador"
+      ],
       "tips": [
         "Entrá después del engage y por el flanco: abrir vos es regalar la pelea.",
         "En jungla marcá el ritmo: río y objetivos antes que kills.",
-        "Avisá tu pico de poder por chat: el equipo juega distinto si sabe cuándo escalás."
+        "Servís para perseguir: no lo sueltes después del primer impacto."
       ],
       "counters": [],
       "sinergias": [],
@@ -6098,8 +6019,21 @@
         "Balanced 50.0% win rate in ranked",
         "Top 15 in the MLCounters meta ranking (#2)"
       ],
-      "tierFecha": "2026-11-11",
-      "tipsOrigen": "auto (rol + atributos oficiales)"
+      "tierFecha": "2026-12-02",
+      "tipsOrigen": "auto (rol + atributos oficiales)",
+      "atributos": {
+        "dano": "físico",
+        "alcance": "melee",
+        "especialidad": [
+          "chase",
+          "finisher"
+        ],
+        "durabilidad": 4,
+        "ofensiva": 8,
+        "control": 4,
+        "dificultadOficial": 7,
+        "recurso": "energy"
+      }
     },
     {
       "id": "ixia",
@@ -6127,14 +6061,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S",
-        "zathong": "S",
-        "esportsnet": "A"
+        "zathong": "S"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.0% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -6174,14 +6107,13 @@
       "tierOrigen": "medido (MLBB Hub + MLCounters)",
       "tierFuentes": {
         "axeetech": "B",
-        "pocketgamer": "S+",
-        "esportsnet": "S"
+        "pocketgamer": "S+"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 50.0% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "mágico",
         "alcance": "melee",
@@ -6229,7 +6161,7 @@
       "metaNotas": [
         "Balanced 50.2% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -6277,7 +6209,7 @@
         "52.6% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#8)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -6326,7 +6258,7 @@
         "57.6% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#7)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -6374,7 +6306,7 @@
         "53.4% win rate in ranked (MLBB Hub, patch 2.2.16a)",
         "Top 15 in the MLCounters meta ranking (#5)"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "ranged",
@@ -6416,14 +6348,13 @@
       "tierFuentes": {
         "axeetech": "B",
         "pocketgamer": "S+",
-        "zathong": "S",
-        "esportsnet": "S"
+        "zathong": "S"
       },
       "tierDisparidad": true,
       "metaNotas": [
         "Balanced 49.4% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -6470,7 +6401,7 @@
       "metaNotas": [
         "Balanced 49.8% win rate in ranked"
       ],
-      "tierFecha": "2026-11-11",
+      "tierFecha": "2026-12-02",
       "atributos": {
         "dano": "físico",
         "alcance": "melee",
@@ -6483,6 +6414,44 @@
         "control": 5,
         "dificultadOficial": 5,
         "recurso": "none"
+      },
+      "tipsOrigen": "auto (rol + atributos oficiales)"
+    },
+    {
+      "id": "dori",
+      "nombre": "Dori",
+      "rol": "Mage",
+      "carril": "Medio",
+      "dificultad": 1,
+      "tier": "?",
+      "curado": false,
+      "tags": [
+        "mágico",
+        "ranged",
+        "poke",
+        "control"
+      ],
+      "tips": [
+        "Zoned con tus habilidades y rotá al río antes de que se arme la pelea.",
+        "En medio limpiá la ola rápido y movete antes que el rival.",
+        "Pegá de lejos y retrocedé; el daño gratis antes de la pelea vale oro."
+      ],
+      "counters": [],
+      "sinergias": [],
+      "wiki": "Dori",
+      "tierOrigen": "sin fuente",
+      "atributos": {
+        "dano": "mágico",
+        "alcance": "ranged",
+        "especialidad": [
+          "poke",
+          "control"
+        ],
+        "durabilidad": 1,
+        "ofensiva": 1,
+        "control": 1,
+        "dificultadOficial": 1,
+        "recurso": "mana"
       },
       "tipsOrigen": "auto (rol + atributos oficiales)"
     }
@@ -6505,7 +6474,7 @@
       "url": "https://www.esports.net/wiki/guides/mlbb-tier-list/"
     }
   ],
-  "tierActualizado": "2026-11-11",
+  "tierActualizado": "2026-12-02",
   "atributosFuente": "mobile-legends.fandom.com (infobox de cada héroe)",
-  "tipsActualizado": "2026-11-11"
+  "tipsActualizado": "2026-12-02"
 }

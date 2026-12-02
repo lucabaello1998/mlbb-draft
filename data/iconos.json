@@ -1,6 +1,6 @@
 {
   "fuente": "Mobile Legends Wiki (Fandom) — arte de Moonton, usado por referencia",
-  "actualizado": "2026-11-11",
+  "actualizado": "2026-12-02",
   "heroes": {
     "layla": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Hero181-portrait.png/revision/latest/scale-to-width-down/154?cb=20241021141031",
     "miya": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Hero011-portrait.png/revision/latest/scale-to-width-down/154?cb=20250407160822",
@@ -127,14 +127,15 @@
     "chip": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero1241-portrait.png/revision/latest/scale-to-width-down/154?cb=20241021140835",
     "gloo": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Hero1041-portrait.png/revision/latest/scale-to-width-down/154?cb=20250403144136",
     "ixia": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Hero1211-portrait.png/revision/latest/scale-to-width-down/154?cb=20241021140752",
-    "hirara": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Hirara_comic_%282%29.jpg/revision/latest/scale-to-width-down/163?cb=20260611165245",
+    "hirara": "https://static.wikia.nocookie.net/mobile-legends/images/1/19/Hero1331-portrait.png/revision/latest/scale-to-width-down/154?cb=20260618091411",
     "julian": "https://static.wikia.nocookie.net/mobile-legends/images/0/0c/Hero1161-portrait.png/revision/latest/scale-to-width-down/154?cb=20241021140636",
     "lukas": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Hero1271-portrait.png/revision/latest/scale-to-width-down/154?cb=20250412174341",
     "kalea": "https://static.wikia.nocookie.net/mobile-legends/images/9/9a/Hero1281-portrait.png/revision/latest/scale-to-width-down/154?cb=20250407160846",
     "obsidia": "https://static.wikia.nocookie.net/mobile-legends/images/0/0b/Hero1301-portrait.png/revision/latest/scale-to-width-down/154?cb=20250928040037",
     "marcel": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Hero1321-portrait.png/revision/latest/scale-to-width-down/154?cb=20260311075303",
     "suyou": "https://static.wikia.nocookie.net/mobile-legends/images/4/41/Hero1261-portrait.png/revision/latest/scale-to-width-down/154?cb=20250412174335",
-    "sora": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Hero1311-portrait.png/revision/latest/scale-to-width-down/154?cb=20251218014024"
+    "sora": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Hero1311-portrait.png/revision/latest/scale-to-width-down/154?cb=20251218014024",
+    "dori": "https://static.wikia.nocookie.net/mobile-legends/images/f/f7/Hero1341-portrait.png/revision/latest/scale-to-width-down/132?cb=20261031030359"
   },
   "items": {
     "Sea Halberd": "https://static.wikia.nocookie.net/mobile-legends/images/8/83/Sea_Halberd.png/revision/latest/scale-to-width-down/64?cb=20240109134257",
